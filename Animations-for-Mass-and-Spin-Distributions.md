@@ -10,5 +10,5 @@
 
 # Mass & Spin Distribution Evolution
 
-[Log-Normal times Merger spin Distributions](https://user-images.githubusercontent.com/50493467/206266945-0c1f03f4-e96d-4223-9685-3648771a7f55.mp4)
+[Log-Normal times Merger spin Distributions](https://user-images.githubusercontent.com/50493467/206267521-5201ab8b-0510-47d7-84f5-727bcc89ad11.mp4)
 
